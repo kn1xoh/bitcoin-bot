@@ -8,7 +8,7 @@
   "level_side": {
     "78000": "below",
     "70000": "below",
-    "60000": "below"
+    "60000": "above"
   },
   "slow": {
     "drop_24": 1795263934,
@@ -17,10 +17,10 @@
   },
   "dd_step": 30.0,
   "ma_side": "below",
-  "rsi_zone": "oversold",
+  "rsi_zone": "normal",
   "fng_zone": "Extreme Fear",
-  "fng_value": 19,
-  "summary_date": "2026-11-30",
+  "fng_value": 12,
+  "summary_date": "2026-12-01",
   "fng_streak": {
     "start": 1793923200,
     "reported": 14
