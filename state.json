@@ -19,11 +19,11 @@
   "ma_side": "below",
   "rsi_zone": "oversold",
   "fng_zone": "Extreme Fear",
-  "fng_value": 6,
+  "fng_value": 9,
   "summary_date": "2026-12-04",
   "fng_streak": {
     "start": 1793923200,
-    "reported": 14
+    "reported": 30
   },
   "last_rise": 1795443720
 }
