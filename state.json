@@ -11,8 +11,8 @@
     "60000": "below"
   },
   "slow": {
-    "drop_24": 1796947202,
-    "drop_168": 1796947202,
+    "drop_24": 1797438630,
+    "drop_168": 1797438630,
     "rise_24": 1796838708,
     "rise_168": 1797115527
   },
@@ -21,7 +21,7 @@
   "rsi_zone": "oversold",
   "fng_zone": "Extreme Fear",
   "fng_value": 6,
-  "summary_date": "2026-12-15",
+  "summary_date": "2026-12-16",
   "fng_streak": {
     "start": 1793923200,
     "reported": 30
