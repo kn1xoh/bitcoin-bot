@@ -13,7 +13,7 @@
   "slow": {
     "drop_24": 1797438630,
     "drop_168": 1797438630,
-    "rise_24": 1797523403,
+    "rise_24": 1797665723,
     "rise_168": 1797115527
   },
   "dd_step": 30.0,
@@ -21,7 +21,7 @@
   "rsi_zone": "normal",
   "fng_zone": "Extreme Fear",
   "fng_value": 12,
-  "summary_date": "2026-12-18",
+  "summary_date": "2026-12-19",
   "fng_streak": {
     "start": 1793923200,
     "reported": 30
