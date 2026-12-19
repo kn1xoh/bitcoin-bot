@@ -18,9 +18,9 @@
   },
   "dd_step": 30.0,
   "ma_side": "below",
-  "rsi_zone": "oversold",
+  "rsi_zone": "normal",
   "fng_zone": "Extreme Fear",
-  "fng_value": 10,
+  "fng_value": 12,
   "summary_date": "2026-12-18",
   "fng_streak": {
     "start": 1793923200,
